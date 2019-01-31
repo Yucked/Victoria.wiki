@@ -12,4 +12,4 @@ First time building a Discord bot? Please follow the official [Discord.NET](http
 - **Discord.NET Support Server**: https://discord.gg/discord-api (Look for channel named dotnet-discord-net ).
 - **Victoria's Support Server**: https://discord.gg/ ZJaVXK8
 
-> This documentation won't be covering all of Victoria's internals but instead will serve as a starting point for your Discord bot. Keep in mind these examples aren't meant to be taken as-is, you're free to do whatever.
+> ❗ This documentation won't be covering all of Victoria's internals but instead will serve as a starting point for your Discord bot. Keep in mind these examples aren't meant to be taken as-is, you're free to do whatever.
