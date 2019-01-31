@@ -56,7 +56,7 @@ Lavalink exposes 4 methods for managing LavaNode's.
 - MoveNodeAsync
 - GetNode
 
-**AddNodeAsync** should be the method in your Ready event. But it varies just a little for DiscordSocketClient and DiscordShardedClient.
+**`AddNodeAsync`** should be the method in your Ready event. But it varies just a little for DiscordSocketClient and DiscordShardedClient.
 
 ```cs
 // Implementation for DiscordSocketClient's ready event.
@@ -75,9 +75,9 @@ private async Task OnShardReady(DiscordSocketClient client) {
 }
 ```
 
-**RemoveNodeAsync** removes an existing LavaNode and returns a bool based on if the LavaNode was removed or not. Keep in mind that it will stop all LavaPlayer's.
+**`RemoveNodeAsync`** removes an existing LavaNode and returns a bool based on if the LavaNode was removed or not. Keep in mind that it will stop all LavaPlayer's.
 
 
-**MoveNodeAsync** is experimental. Purpose is to change Lavalink servers. It aims  to preserve LavaNode's state while you change Lavalink servers or have to change anything in Configuration. Chances are it won't work since Victoria doesn't handle Lavalink resume. Blame it on  [dotnet/corefx#34398](https://github.com/dotnet/corefx/issues/34398).
+**`MoveNodeAsync`** is experimental. Purpose is to change Lavalink servers. It aims  to preserve LavaNode's state while you change Lavalink servers or have to change anything in Configuration. Chances are it won't work since Victoria doesn't handle Lavalink resume. Blame it on  [dotnet/corefx#34398](https://github.com/dotnet/corefx/issues/34398).
 
-**GetNode** returns a existing LavaNode or a default LavaNode AKA null node if it doesn't exist.
+**`GetNode`** returns a existing LavaNode or a default LavaNode AKA null node if it doesn't exist.
