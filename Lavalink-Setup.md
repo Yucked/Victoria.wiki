@@ -1,5 +1,6 @@
-In order to use Lavalink you need the latest version of Java SDK. Grab the latest version Java SE (11). Once installed run `java --version` in a command prompt and you should get something similar below:
+In order to use Lavalink you need the latest version of Java SDK. Grab the latest version [Java SE (11)](https://www.oracle.com/technetwork/java/javase/downloads/index.html). Once installed run `java --version` in a command prompt and you should get something similar below:
 
+![](https://i.imgur.com/OyX0rcT.png)
 
 Next, you need to download the latest version of Lavalink. You can download the binary from [here](https://ci.fredboat.com/viewLog.html?buildId=lastSuccessful&buildTypeId=Lavalink_Build&tab=artifacts&guest=1). Create a new file named `application.yml` (in Lavalink's directory) with the following configuration:
 
