@@ -10,7 +10,7 @@
 - Added `event`keyword with `Func<T>`.
 - Added `LavaRestClient` that handles all Lavalink REST features.
 - VictoriaExtensions now contains a method for figuring out if next track should be played
-- Added LavaBaseClient#GetPlayer method.
+- Added `LavaBaseClient#GetPlayer` method.
 
 ### `Removals:`
 - Removed `LavaNode`, `LavaBaseClient` now acts as a `LavaNode`.
@@ -19,16 +19,16 @@
 - Removed `TrackInfo`.
 
 ### `Modifications:`
-- Fixed HTTPHelper#WithCustomHeaders existing header exception.
+- Fixed `HTTPHelper#WithCustomHeaders` existing header exception.
 - Skip method now replaces tracks and returns the old track.
-- LavaPlayer#Dispose properly disposes and destroys player.
-- LavaQueue#TryDequeue first checks if there are any elements.
-- Modified LavaBaseClient#GetTracksAsync method so it properly builds SearchResult.
+- `LavaPlayer#Dispose` properly disposes and destroys player.
+- `LavaQueue#TryDequeue` first checks if there are any elements.
+- Modified `LavaBaseClient#GetTracksAsync` method so it properly builds `SearchResult`.
 - Changed namespace for Entities.XXX to Entities.
 - Fixed AccessViolation/StackOverFlowExceptions.
 - Fixed track sting being null.
 - Fixed guildId being ulong.
-- Changed CTOR of LavaRestClient. All args are now required.
+- Changed CTOR of `LavaRestClient`. All args are now required.
 
 ## `v3.0`
 
