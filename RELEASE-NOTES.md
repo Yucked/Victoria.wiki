@@ -22,7 +22,7 @@
 - Fixed HTTPHelper#WithCustomHeaders existing header exception.
 - Skip method now replaces tracks and returns the old track.
 - LavaPlayer#Dispose properly disposes and destroys player.
-- LavaQueue#TryDequeue first checks if there are any elemen.ts
+- LavaQueue#TryDequeue first checks if there are any elements.
 - Modified LavaBaseClient#GetTracksAsync method so it properly builds SearchResult.
 - Changed namespace for Entities.XXX to Entities.
 - Fixed AccessViolation/StackOverFlowExceptions.
