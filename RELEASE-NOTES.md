@@ -1,4 +1,4 @@
-## `v4.0-Alpha`
+## `v4.x`
 
 #### `Additions:`
 - Added `LavaBaseClient` that acts as a base class for `LavaSocketClient` and `LavaShardClient`. `LavaBaseClient` implements all the methods and features that are needed for socket and shard client.
