@@ -11,12 +11,26 @@
 - Added `LavaRestClient` that handles all Lavalink REST features.
 - VictoriaExtensions now contains a method for figuring out if next track should be played
 - Added `LavaBaseClient#GetPlayer` method.
+- Created an extensions method of `Func<LogMessage, Task>` and replaced all logging statements with the extension method.
+- Added locks for `LavaQueue` methods.
+- Re-added `LavaBaseClient#DisconnectAsync`.
+~~- Added existing argument for ConnectAsync which tries to restart websocket connection if closed and updates player.~~
+~~- Added `ShouldPreservePlayers` incase Lavalink dies.~~
+- Added `PlayerState` struct to make JSON deserialization faster.
+- Added documentation for Configuration properties.
+- Added `LavaBaseClient#MoveChannelsAsync(IVoiceChannel)` to move voice channels.
+- Added `UpdateTextChannel(ulong, ITextChannel)` that changes player's text channel.
+- Added more configuration options such as: `AutoDisconnect`, `PreservePlayers`, `InactivityTimeout`.
 
 ### `Removals:`
 - Removed `LavaNode`, `LavaBaseClient` now acts as a `LavaNode`.
 - Removed `Lavalink`, there is no purpose of `Lavalink`.
 - Removed `LavaState`, no purpose.
 - Removed `TrackInfo`.
+- Removed redundant cast for `BufferSize`.
+- Removed bloat from `StartAsync`.
+- Removed `ShouldPreservePlayers` property from Configuration.
+- Removed resudue of `ShouldPresevePlayers` and all logic related to it.
 
 ### `Modifications:`
 - Fixed `HTTPHelper#WithCustomHeaders` existing header exception.
@@ -29,6 +43,18 @@
 - Fixed track sting being null.
 - Fixed guildId being ulong.
 - Changed CTOR of `LavaRestClient`. All args are now required.
+- Fixed configuration related bug
+- Set `CurrentVolume` to 100 in LavaPlayer CTOR.
+- Moved `SocketVoiceState` from LavaBaseClient to LavaPlayer.
+- FinishedEvent now sets `IsPlaying` to false.
+- Fixed reconnect attempts bug in SocketHelper.
+- Moved classes to Responses folder.
+- Specified default values for Configuration properties.
+- Changed `LavaRestClient#TracksRequestAsync` to `LavaRestClient#SearchTracksAsync`.
+- Changed setter modifier of VoiceChannel and TextChannel to internal.
+- `LavaShardClient` and `LavaSocketClient` now check `PreservePlayers` before clearing up players in disonnect event.
+- Made configuration field protected.
+- `OnUserVoiceStateUpdated` now handles auto disconnecting if there are no users in voice channel.
 
 ## `v3.0`
 
