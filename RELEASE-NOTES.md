@@ -55,6 +55,7 @@
 - `LavaShardClient` and `LavaSocketClient` now check `PreservePlayers` before clearing up players in disonnect event.
 - Made configuration field protected.
 - `OnUserVoiceStateUpdated` now handles auto disconnecting if there are no users in voice channel.
+- Made it sweeter (using `??=` to fix configuration issue, see #35).
 
 ## `v3.0`
 
