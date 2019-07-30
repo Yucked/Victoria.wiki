@@ -1,3 +1,7 @@
+## `v5.x`
+
+
+
 ## `v4.x`
 
 #### `Additions:`
@@ -21,6 +25,7 @@
 - Added `LavaBaseClient#MoveChannelsAsync(IVoiceChannel)` to move voice channels.
 - Added `UpdateTextChannel(ulong, ITextChannel)` that changes player's text channel.
 - Added more configuration options such as: `AutoDisconnect`, `PreservePlayers`, `InactivityTimeout`.
+- Added `Provider` property for `LavaTrack` object.
 
 ### `Removals:`
 - Removed `LavaNode`, `LavaBaseClient` now acts as a `LavaNode`.
@@ -56,10 +61,3 @@
 - Made configuration field protected.
 - `OnUserVoiceStateUpdated` now handles auto disconnecting if there are no users in voice channel.
 - Made it sweeter (using `??=` to fix configuration issue, see #35).
-
-## `v3.0`
-
-
-
-
-## `v2.0`
