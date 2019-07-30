@@ -1,5 +1,0 @@
-- [Home](https://github.com/Yucked/Victoria/wiki)
-- [Lavalink Setup](https://github.com/Yucked/Victoria/wiki/Lavalink-Setup)
-- [Handling Lavalink](https://github.com/Yucked/Victoria/wiki/Handling-Lavalink)
-- [LavaNodes In Massive Detail](https://github.com/Yucked/Victoria/wiki/LavaNodes-Explained)
-- [OwO LavaPlayer](https://github.com/Yucked/Victoria/wiki/LavaPlayer-What's-This%3F)
