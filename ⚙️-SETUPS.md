@@ -1,3 +1,5 @@
+## `🌋 LAVALINK SETUP`
+
 - Before you get to programming you need to download Lavalink server. You can either download it from the [RELEASE](https://github.com/Frederikam/Lavalink/releases) tab or directly from the [CI](https://ci.fredboat.com/viewLog.html?buildId=lastSuccessful&buildTypeId=Lavalink_Build&tab=artifacts&guest=1).
 
 - Now move on to downloading `application.yml` which can be downloaded from [here](https://github.com/Frederikam/Lavalink/blob/master/LavalinkServer/application.yml.example) or if you're lazy it's below v.
@@ -53,3 +55,6 @@ Copy and paste the above into a new file and name it as `application.yml` and pu
 > ⚠️ It is recommended to put Lavalink and application.yml in the same directory. You'd be better off creating a new folder called Lavalink server and place everything in it.
 
 Now that you've the basics it's time to startup the server. Open a command prompt in the same directory as Lavalink (SHIFT + Right Click -> Open Powershell here / Open Command Prompt here) and type in `java -jar lavalink.jar`. This should start up Lavalink.
+
+
+## `❄️ FROSTBYTE SETUP`
