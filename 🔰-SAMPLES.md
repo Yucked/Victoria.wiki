@@ -30,8 +30,8 @@ socketClient.Ready += OnReady;
 private async Task OnReady(){
 await _lavaClient.StartAsync(_socketClient);
 
-// StartAsync also takes an optional Configuration if none is passed then it will use the default settings specified
-// in application.yml.
+// StartAsync also takes an optional Configuration if none is passed then 
+// it will use the default settings specified in application.yml.
 }
 ```
 
