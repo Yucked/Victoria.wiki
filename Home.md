@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://i.imgur.com/i6wyG8k.gif" widht="70%">
+  <img src="https://i.imgur.com/OibdkEz.png">
 </p>  
 
-Victoria is a Lavalink wrapper for Discord.NET. It follows the same naming convention as Sharplink to make it easier to switch and provides full Lavalink support.
+Victoria is a Lavalink/Frostbyte wrapper for Discord.NET.
 
 ---
 
