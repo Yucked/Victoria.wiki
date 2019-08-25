@@ -1,3 +1,10 @@
+## `Victoria v3 Example`
+
+Example: https://github.com/DraxCodes/Party-Bot
+- Commands: [AudioModule.cs](https://github.com/DraxCodes/Party-Bot/blob/master/PartyBot/Modules/AudioModule.cs)
+- Service: [AudioService.cs](https://github.com/DraxCodes/Party-Bot/blob/master/PartyBot/Services/AudioService.cs)
+
+
 ## `Victoria v4 Sample`
 
 Once you've Lavalink set-up and running it's time to connect your bot to it. Make sure you've the basic structure of your bot such as command handler hooked up and can login etc since I won't be covering it in this guide. 
@@ -40,7 +47,7 @@ From here on, you can get `LavaRestClient` and `LavaSocketClient` from your DI i
 
 Feel free to read the method's documentation. For getting tracks you can use `LavaRestClient#SearchYouTubeAsync` or `SearchSoundCloudAsync` or `SearchTracksAsync` with Urls etc.
 
-## `Victoria v4 Example Bot`
+## `Victoria v4 Examples`
 
 Simple Bot Example: https://github.com/DraxCodes/StreamMusicBot
 * Commands: [Music.cs](https://github.com/DraxCodes/StreamMusicBot/blob/master/StreamMusicBot/Modules/Music.cs)
