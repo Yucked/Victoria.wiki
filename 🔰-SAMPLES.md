@@ -39,3 +39,9 @@ On your Lavalink server you will see that a connection has been opened. So, HOW 
 From here on, you can get `LavaRestClient` and `LavaSocketClient` from your DI in your Music service and connect to a voice channel using `LavaSocketClient#ConnectAsync(IVoiceChannel)`. This method returns a `LavaPlayer` that you can use to Play, Stop, Pause, etc. 
 
 Feel free to read the method's documentation. For getting tracks you can use `LavaRestClient#SearchYouTubeAsync` or `SearchSoundCloudAsync` or `SearchTracksAsync` with Urls etc.
+
+## `Victoria v4 Example Bot`
+
+Simple Bot Example: https://github.com/DraxCodes/StreamMusicBot
+* Commands: [Music.cs](https://github.com/DraxCodes/StreamMusicBot/blob/master/StreamMusicBot/Modules/Music.cs)
+* Music Service: [MusicService.cs](https://github.com/DraxCodes/StreamMusicBot/blob/master/StreamMusicBot/Services/MusicService.cs)
