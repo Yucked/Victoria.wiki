@@ -55,6 +55,3 @@ Copy and paste the above into a new file and name it as `application.yml` and pu
 > ⚠️ It is recommended to put Lavalink and application.yml in the same directory. You'd be better off creating a new folder called Lavalink server and place everything in it.
 
 Now that you've the basics it's time to startup the server. Open a command prompt in the same directory as Lavalink (SHIFT + Right Click -> Open Powershell here / Open Command Prompt here) and type in `java -jar lavalink.jar`. This should start up Lavalink.
-
-
-## `❄️ FROSTBYTE SETUP`
