@@ -83,7 +83,10 @@ private async Task OnTrackEndedAsync(TrackEndEventArgs args) {
   return;
 
  if (!args.Player.Queue.TryDequeue(out var track))
-  await args.Player.TextChannel.SendMessageAsync("No more tracks to play.");
+  {
+    await args.Player.TextChannel.SendMessageAsync("No more tracks to play.");
+    return;
+  }
 
  await args.Player.PlayAsync(track);
  await args.Player.TextChannel.SendMessageAsync($ "Now playing: {track.Title}");
