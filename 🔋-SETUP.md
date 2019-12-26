@@ -7,9 +7,6 @@
 server: # REST and WS server
   port: 2333
   address: 0.0.0.0
-spring:
-  main:
-    banner-mode: log
 lavalink:
   server:
     password: "youshallnotpass"
@@ -27,6 +24,11 @@ lavalink:
     youtubeSearchEnabled: true
     soundcloudSearchEnabled: true
     gc-warnings: true
+    #ratelimit:
+      #ipBlocks: ["1.0.0.0/8", "..."] # list of ip blocks
+      #excludedIps: ["...", "..."] # ips which should be explicit excluded from usage by lavalink
+      #strategy: "RotateOnBan" # RotateOnBan | LoadBalance | NanoSwitch | RotatingNanoSwitch
+      #searchTriggersFail: true # Whether a search 429 should trigger marking the ip as failing
 
 metrics:
   prometheus:
