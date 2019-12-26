@@ -1,6 +1,6 @@
 ## `🌋 LAVALINK SETUP`
 
-- Before you get to programming you need to download Lavalink server. You can either download it from the [RELEASE](https://github.com/Frederikam/Lavalink/releases) tab or directly from the [CI](https://ci.fredboat.com/viewLog.html?buildId=lastSuccessful&buildTypeId=Lavalink_Build&tab=artifacts&guest=1).
+- Before you get to programming you need to download Lavalink server. You can either download it from the [RELEASE](https://github.com/Frederikam/Lavalink/releases) tab.
 
 - Now move on to downloading `application.yml` which can be downloaded from [here](https://github.com/Frederikam/Lavalink/blob/master/LavalinkServer/application.yml.example) or if you're lazy it's below v.
 ```yaml
