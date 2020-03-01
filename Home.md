@@ -1,15 +1,14 @@
 <p align="center">
-  <img src="https://i.imgur.com/OibdkEz.png">
-</p>  
-
-Victoria is a Lavalink/Frostbyte wrapper for Discord.NET.
+	<img src="https://i.imgur.com/bsnlHII.png" />
+	</br>
+	<p align="center">
+Welcome to Victoria's documentation! This guide will cover how to use Victoria but wouldn't cover the following: Building a Discord bot, Teaching you how to code, How to conquer the world.
+  </p>
+</p>
 
 ---
 
-### `🔰 Beginners!`
-First time building a Discord bot? Please follow the official [Discord.NET](https://docs.stillu.cc/guides/introduction/intro.html) guide to familiarize yourself otherwise this documentation won't be any good.
-
-- **Discord.NET Support Server**: https://discord.gg/discord-api (Look for channel named dotnet-discord-net ).
-- **Victoria's Support Server**: https://discord.gg/TXz6sKA
-
-> ❗ This documentation won't be covering all of Victoria's features but instead will serve as a starting point for your Discord bot. Keep in mind these examples aren't meant to be taken as-is, you're free to do whatever.
+### `🧩 Resources:`
+- Discord.NET documentation: https://docs.stillu.cc/index.html
+- Discord.NET discord channel: https://discordapp.com/invite/jkrBmQR
+- Victoria discord server: https://discord.gg/TXz6sKA
