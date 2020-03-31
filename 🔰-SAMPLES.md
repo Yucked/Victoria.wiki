@@ -1,12 +1,5 @@
 > **Once you've Lavalink set-up and running it's time to connect your bot to it. Make sure you've the basic structure of your bot such as command handler hooked up and can login etc since I won't be covering it in this guide.**
 
-## `Victoria v3 Example`
-
-Example: https://github.com/DraxCodes/Party-Bot
-- Commands: [AudioModule.cs](https://github.com/DraxCodes/Party-Bot/blob/master/PartyBot/Modules/AudioModule.cs)
-- Service: [AudioService.cs](https://github.com/DraxCodes/Party-Bot/blob/master/PartyBot/Services/AudioService.cs)
-
-
 ## `Victoria v4 Sample`
 
 - Download and install Victoria v4 from Nuget.
@@ -161,3 +154,9 @@ namespace MyBot.Modules
     }
 }
 ```
+
+## `Victoria v5 Example`
+
+Example: https://github.com/DraxCodes/Party-Bot
+- Commands: [AudioModule.cs](https://github.com/DraxCodes/Party-Bot/blob/master/PartyBot/Modules/AudioModule.cs)
+- Service: [AudioService.cs](https://github.com/DraxCodes/Party-Bot/blob/master/PartyBot/Services/LavaLinkAudio.cs)
