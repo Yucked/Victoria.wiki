@@ -24,36 +24,37 @@ Several of v6 changes were ported to v5.2 to ease transitioning to v6.0, if some
 v5.2 can be considered an internal rewrite. The purpose is to prepare users for v6.0 whilst also keeping it close to < v5.1.
 
 #### `✚ Additions:`
-- Added internal properties in `LavaConfig` for ws/http endpoints.
-- Added `SearchType` instead of individual methods for each search provider.
-- Added `ReadAsJson<T>` to deserialize JSON stream to type T.
-- Added `LavaTrackPropertyConverter` to convert tracks property in `SearchResult`.
-- Added rest endpoints for track decoding in `TrackDecoder`.
-- Added `LongToTimeSpanConverter` for converter long values to TimeSpan.
-- Added `Enqueue(IEnumerable<T>)` for enqueuing collection of T's.
-- Added `PlayArgs` for Lavalink, Lavalink added additional `PlayAsync` arguments.
-- Added `VoiceState` and `IDictionary<ulong, VoiceState>` to keep track of `SocketVoiceStates` in `LavaNode`.
+- Added internal properties in `LavaConfig` for ws/http endpoints
+- Added `SearchType` instead of individual methods for each search provider
+- Added `ReadAsJson<T>` to deserialize JSON stream to type T
+- Added `LavaTrackPropertyConverter` to convert tracks property in `SearchResult`
+- Added rest endpoints for track decoding in `TrackDecoder`
+- Added `LongToTimeSpanConverter` for converter long values to TimeSpan
+- Added `Enqueue(IEnumerable<T>)` for enqueuing collection of T's
+- Added `PlayArgs` for Lavalink, Lavalink added additional `PlayAsync` arguments
+- Added `VoiceState` and `IDictionary<ulong, VoiceState>` to keep track of `SocketVoiceStates` in `LavaNode`
+- Added Lavalink's beta `Filters` and filter related methods
 
 
 #### `✘ Removals:`
-- Removed `HttpClient` from `LyricsResolver`, `ArtworkResolver`, `RoutePlanner` and `LavaNode`.
-- Removed `SearchResponseConverter` and `WebSocketResponseConverter`.
-- Removed `BaseWSResponse`.
-- Removed dupes of event args from websocket.
-- Removed `IVoiceState` and `SocketVoiceServer` properties from `LavaPlayer`.
+- Removed `HttpClient` from `LyricsResolver`, `ArtworkResolver`, `RoutePlanner` and `LavaNode`
+- Removed `SearchResponseConverter` and `WebSocketResponseConverter`
+- Removed `BaseWSResponse`
+- Removed dupes of event args from websocket
+- Removed `IVoiceState` and `SocketVoiceServer` properties from `LavaPlayer`
 
 #### `🪄 Modifications:`
-- Updated `LyricsResolver` to better parse Genius's HTML/JSON and reuse `HttpClient`.
-- Updated `ArtworkResolver` to use System.Text.Json instead of Newtonsoft.Json.
-- Updated `SearchAsync` from `LavaNode` to use `SearchType`.
-- Modified `RoutePlanner` to use `HttpClient` from `VictoriaExtensions`.
-- Renamed `PlaylistInfo` to `SeachPlaylist`.
-- Renamed `RestException` to `SearchException`.
-- Renamed `LoadStatus` to `SearchStatus`.
-- Modified `SkipAsync` in `LavaPlayer` to return the skipped track and the current track.
-- Moved route and search responses into their respective directories.
-- Moved project to target `netcoreapp3.1`.
-- Moved player payloads into their respective directory.
+- Updated `LyricsResolver` to better parse Genius's HTML/JSON and reuse `HttpClient`
+- Updated `ArtworkResolver` to use System.Text.Json instead of `Newtonsoft.Json`
+- Updated `SearchAsync` from `LavaNode` to use `SearchType`
+- Modified `RoutePlanner` to use `HttpClient` from `VictoriaExtensions`
+- Renamed `PlaylistInfo` to `SearchPlaylist`
+- Renamed `RestException` to `SearchException`
+- Renamed `LoadStatus` to `SearchStatus`
+- Modified `SkipAsync` in `LavaPlayer` to return the skipped track and the current track
+- Moved route and search responses into their respective directories
+- Moved project to target `netcoreapp3.1`
+- Moved player payloads into their respective directory
 
 ---
 
