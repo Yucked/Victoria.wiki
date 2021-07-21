@@ -1,7 +1,66 @@
-## `v5.x`
+### `v6.0`
+With 6.0 release, the project structure and internals have changed. The project targets .NET 5 and .NET 6 and includes an additional package, Microsoft.Extensions.Logging.Abstractions, to provide better logging support. Few of the changes were already introduced in v5.2 and above though moving onwards from v6.0, the project structure will remain the same more or less.
+
+Several of v6 changes were ported to v5.2 to ease transitioning to v6.0, if something isn't mentioned in v6.0 changelog please refer to v5.2 as changes are likely documented there.
+
+
+#### `✘ Removals:`
+- `LavaNode` no longer contains `Log` event
+
+
+#### `🪄 Modifications:`
+- Node related items have been moved to `Node` directory which also includes `LavaNode`'s event args
+- Player related items have been moved to `Player` directory which also includes `Decoder`, `Filters` and player related args
+- Search and Route responses have been moved to `Responses/Search` and `Responses/Route`
+- `LavaConfig` has been renamed to `NodeConfiguration`
+- `NodeConfiguration` no longer contains WebSocket configuration
+- `WebSocketConfiguration` contains websocket related settings
+- `WebSocketClient` now contains appropriate event args
+- `LyricsResolver` contains an additional method to search via artist and title for Genius and OVH
+
+---
+
+### `v5.2`
+v5.2 can be considered an internal rewrite. The purpose is to prepare users for v6.0 whilst also keeping it close to < v5.1.
+
+#### `✚ Additions:`
+- Added internal properties in `LavaConfig` for ws/http endpoints.
+- Added `SearchType` instead of individual methods for each search provider.
+- Added `ReadAsJson<T>` to deserialize JSON stream to type T.
+- Added `LavaTrackPropertyConverter` to convert tracks property in `SearchResult`.
+- Added rest endpoints for track decoding in `TrackDecoder`.
+- Added `LongToTimeSpanConverter` for converter long values to TimeSpan.
+- Added `Enqueue(IEnumerable<T>)` for enqueuing collection of T's.
+- Added `PlayArgs` for Lavalink, Lavalink added additional `PlayAsync` arguments.
+- Added `VoiceState` and `IDictionary<ulong, VoiceState>` to keep track of `SocketVoiceStates` in `LavaNode`.
+
+
+#### `✘ Removals:`
+- Removed `HttpClient` from `LyricsResolver`, `ArtworkResolver`, `RoutePlanner` and `LavaNode`.
+- Removed `SearchResponseConverter` and `WebSocketResponseConverter`.
+- Removed `BaseWSResponse`.
+- Removed dupes of event args from websocket.
+- Removed `IVoiceState` and `SocketVoiceServer` properties from `LavaPlayer`.
+
+#### `🪄 Modifications:`
+- Updated `LyricsResolver` to better parse Genius's HTML/JSON and reuse `HttpClient`.
+- Updated `ArtworkResolver` to use System.Text.Json instead of Newtonsoft.Json.
+- Updated `SearchAsync` from `LavaNode` to use `SearchType`.
+- Modified `RoutePlanner` to use `HttpClient` from `VictoriaExtensions`.
+- Renamed `PlaylistInfo` to `SeachPlaylist`.
+- Renamed `RestException` to `SearchException`.
+- Renamed `LoadStatus` to `SearchStatus`.
+- Modified `SkipAsync` in `LavaPlayer` to return the skipped track and the current track.
+- Moved route and search responses into their respective directories.
+- Moved project to target `netcoreapp3.1`.
+- Moved player payloads into their respective directory.
+
+---
+
+### `v5.x`
 Version 5.x is a mix of v4 and v3. v4 was mostly flawed mainly because it separated Lavalink's WebSocket and Rest into 2 different classes known as `LavaSocketClient`/`LavaShardClient` and `LavaRestClient`. Overall this update focuses on performance and easier code readability.
 
-### `Additions:`
+#### `✚ Additions:`
 - Added `LavaNode` which represents a single Lavalink connection. From v4 -> v5: `LavaNode` is `LavaBaseClient` + `LavaRestClient`.
 - Added exceptions. Instead of keeping everything silent like v4. v5 throws exception is something isn't set to make it easier to debug and etc.
 - Added `PlayerState` in `LavaPlayer` which represents player current state e.g, `Playing`, `Paused`, `Stopped`, etc.
@@ -9,7 +68,7 @@ Version 5.x is a mix of v4 and v3. v4 was mostly flawed mainly because it separa
 - Added `LavaNode#HasPlayer`.
 - Added JsonConverter for `SearchResponse` and WebSocket events.
 
-### `Removals:`
+#### `✘ Removals:`
 - Removed `LavaBaseClient`, `LavaSocketClient`, `LavaShardClient` and `LavaRestClient`.
 - Removed Newtonsoft.Json.
 - Removed `SocketHelper`.
@@ -17,11 +76,12 @@ Version 5.x is a mix of v4 and v3. v4 was mostly flawed mainly because it separa
 - Removed `LyricsHelper`.
 - Removed extensions related to fetching lyrics and thumbnails.
 
-### `Modifications:`
+#### `🪄 Modifications:`
 
-## `v4.x`
+---
 
-### `Additions:`
+### `v4.x`
+#### `✚ Additions:`
 - Added `LavaBaseClient` that acts as a base class for `LavaSocketClient` and `LavaShardClient`. `LavaBaseClient` implements all the methods and features that are needed for socket and shard client.
 - Added `LavaSocketClient` which supports `DiscordSocketClient`.
 - Added `LavaShardClient` which supports `DiscordShardedClient`.
@@ -44,7 +104,7 @@ Version 5.x is a mix of v4 and v3. v4 was mostly flawed mainly because it separa
 - Added more configuration options such as: `AutoDisconnect`, `PreservePlayers`, `InactivityTimeout`.
 - Added `Provider` property for `LavaTrack` object.
 
-### `Removals:`
+#### `✘ Removals:`
 - Removed `LavaNode`, `LavaBaseClient` now acts as a `LavaNode`.
 - Removed `Lavalink`, there is no purpose of `Lavalink`.
 - Removed `LavaState`, no purpose.
@@ -54,7 +114,7 @@ Version 5.x is a mix of v4 and v3. v4 was mostly flawed mainly because it separa
 - Removed `ShouldPreservePlayers` property from Configuration.
 - Removed residue of `ShouldPresevePlayers` and all logic related to it.
 
-### `Modifications:`
+#### `🪄 Modifications:`
 - Fixed `HTTPHelper#WithCustomHeaders` existing header exception.
 - Skip method now replaces tracks and returns the old track.
 - `LavaPlayer#Dispose` properly disposes and destroys player.
