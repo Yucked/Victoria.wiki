@@ -17,6 +17,9 @@ Several of v6 changes were ported to v5.2 to ease transitioning to v6.0, if some
 - `WebSocketConfiguration` contains websocket related settings
 - `WebSocketClient` now contains appropriate event args
 - `LyricsResolver` contains an additional method to search via artist and title for Genius and OVH
+- `LavaNode`'s event args now contain a generic T with `LavaPlayer` constraint, if you're using your own LavaPlayer which inherits from `LavaPlayer, please provide that as parameter
+- `LavaPlayer` methods only check if `PlayerState` is set to `PlayerState.None`
+
 
 ---
 
