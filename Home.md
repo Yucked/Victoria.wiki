@@ -23,8 +23,8 @@ Welcome to Victoria's documentation! This guide will cover how to use Victoria b
 </p>
 
 Before we get to programming, we need to download the latest version of Lavalink and Application.yml:
-> https://github.com/Frederikam/Lavalink/releases  
-> https://github.com/Frederikam/Lavalink/blob/master/LavalinkServer/application.yml.example
+> https://github.com/freyacodes/Lavalink/releases  
+> https://github.com/freyacodes/Lavalink/blob/master/LavalinkServer/application.yml.example
 
 To start Lavalink, open a new shell window where Lavalink is located at and type in: `java -jar Lavalink.jar`.
 
