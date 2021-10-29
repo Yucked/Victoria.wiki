@@ -231,3 +231,43 @@ private async Task OnTrackEnded(TrackEndedEventArgs args) {
         $"{args.Reason}: {args.Track.Title}\nNow playing: {track.Title}");
 }
 ```
+
+# 🎶 Fetching Lyrics
+You want to spice up your bot? Say no more fam! Victoria offers 2 built-in lyric providers: OVH and Genius! Lyrics can be searched using the `LyricsResolver` class. Extension methods are also provided for `LavaTrack`: `FetchLyricsFromGeniusAsync` & `FetchLyricsFromOVHAsync`.
+
+```cs
+private static readonly IEnumerable<int> Range = Enumerable.Range(1900, 2000);
+
+[Command("Genius", RunMode = RunMode.Async)]
+public async Task ShowGeniusLyrics() {
+    if (!_lavaNode.TryGetPlayer(Context.Guild, out var player)) {
+        await ReplyAsync("I'm not connected to a voice channel.");
+        return;
+    }
+
+    if (player.PlayerState != PlayerState.Playing) {
+        await ReplyAsync("Woaaah there, I'm not playing any tracks.");
+        return;
+    }
+
+    var lyrics = await player.Track.FetchLyricsFromGeniusAsync();
+    if (string.IsNullOrWhiteSpace(lyrics)) {
+        await ReplyAsync($"No lyrics found for {player.Track.Title}");
+        return;
+    }
+
+    var splitLyrics = lyrics.Split('\n');
+    var stringBuilder = new StringBuilder();
+    foreach (var line in splitLyrics) {
+        if (Range.Contains(stringBuilder.Length)) {
+            await ReplyAsync($"```{stringBuilder}```");
+            stringBuilder.Clear();
+        }
+        else {
+            stringBuilder.AppendLine(line);
+        }
+    }
+
+    await ReplyAsync($"```{stringBuilder}```");
+}
+```
