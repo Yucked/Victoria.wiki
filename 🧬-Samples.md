@@ -7,7 +7,7 @@ The following samples are for version `5.1.X`. For updated and complete samples,
 - `v5.2+`: https://github.com/Yucked/Victoria/tree/examples/v5
 - `v6.0+`: https://github.com/Yucked/Victoria/tree/examples/v6
 
-## ▶️ Auto Play
+# ▶️ Auto Play
 Auto-Play can be easily achieved using `OnTrackEnded` event and managing music requests using `DefaultQueue`.
 ```cs
 private async Task OnTrackEnded(TrackEndedEventArgs args) {
@@ -95,7 +95,7 @@ public async Task PlayAsync([Remainder] string searchQuery) {
 }
 ```
 
-## ⚠️ Exception Handling
+# ⚠️ Exception Handling
 All of the exceptions are logged to `OnLog` event. In order to catch exceptions and debug, you must subscribe to the event.
 ```cs
 _lavaNode.OnLog += arg => {
