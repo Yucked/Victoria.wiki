@@ -5,11 +5,9 @@
 	Welcome to Victoria's long overdue documentation! Victoria is an asynchronous Lavalink 🌋 wrapper for Discord.NET which provides more options and performs better than all .NET Lavalink libraries combined.
   </p>
 </p>
-<br>
 
----
 
-## Introduction
+# Introduction
 
 Victoria utilizes several advance concepts similar to Discord.NET. The code style is rather easy to follow. Objects, properties and methods follow simple naming conventions. The main objects in Victoria are the following:
 
