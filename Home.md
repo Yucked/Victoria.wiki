@@ -41,7 +41,7 @@ Older versions of Victoria have used .NET Standard and these versions include: 1
 ## 🧰 Lavalink Setup
 
 Before we get to programming, we need to download the latest version of Lavalink and Application.yml. 
-- **GitHub:** You can get an official release of Lavalink from their GitHub release section. https://github.com/Frederikam/Lavalink/releases
+- **GitHub:** You can get an official release of Lavalink from their GitHub release section. https://github.com/freyacodes/Lavalink/releases
 - **CI Server:** If you believe Lavalink is misbehaving (tracks not playing, etc) then you can check CI releases. Chances are there is a fix out already. https://ci.fredboat.com/viewLog.html?buildId=lastSuccessful&buildTypeId=Lavalink_Build&tab=artifacts&guest=1
 - **application.yml:** Once you've Lavalink downloaded it's time to create a new file application.yml. This file holds Lavalink configuration. https://github.com/Frederikam/Lavalink/blob/master/LavalinkServer/application.yml.example
 
