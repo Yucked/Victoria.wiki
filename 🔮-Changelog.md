@@ -1,3 +1,22 @@
+### `v7.0`
+Victoria 7.x rewrites focuses on Lavalink v4 support. Lavalink v4 introduces several changes which break Victoria's functionality on v6.x, to avoid codebase overhaul on user's end, breaking changes are minimal on Victoria' end.
+
+#### `➕ Additions:`
+- `ExceptionSeverity` for Lavalink exceptions
+- Introduced `ISRC`, `SourceName`, `PluginInfo`, `Artwork` properties in `LavaTrack`
+- Added `LavaNodeExtensions`, `LavaPlayerExtensions` for non-API methods.
+- Added `GetLavalinkVersionAsync`, `GetLavalinkStatsAsync`, `UpdatePlayerAsync`, `UpdateSessionAsync`, `DestroyPlayerAsync` methods to `LavaNode`.
+
+#### `❌ Removals:`
+- `ArtworkResolver`, `LyricsResolver` have been moved to Victoria.Addons, this will be a separate package.
+- Removed `Bands`, `TextChannel`, `VoiceChannel`, `IsConnected` properties from `LavaPlayer`.
+
+#### `💀 Modifications:`
+- `Vueue` is renamed to `LavaQueue`, this change my be reverted.
+- `LavaPlayer` no longer contains method for controlling the player.
+- `RoutePlanner` has been merged with `LavaNode`.
+
+
 ### `v6.0`
 With 6.0 release, the project structure and internals have changed. The project targets .NET 5 and .NET 6 and includes an additional package, Microsoft.Extensions.Logging.Abstractions, to provide better logging support. Few of the changes were already introduced in v5.2 and above though moving onwards from v6.0, the project structure will remain the same more or less.
 
